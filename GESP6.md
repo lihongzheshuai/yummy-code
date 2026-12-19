@@ -34,3 +34,4 @@
 | `P3378` | P3378 【模板】堆 | [源码](gesp/6/practice/P3378.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p3378/) · [博客](https://www.coderli.com/gesp-6-luogu-p3378/) |
 | `P3397` | P3397 地毯 | [源码](gesp/6/practice/P3397.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p3397/) · [博客](https://www.coderli.com/gesp-6-luogu-p3397/) |
 | `P5788` | P5788 【模板】单调栈 | [源码](gesp/6/practice/P5788.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p5788/) · [博客](https://www.coderli.com/gesp-6-luogu-p5788/) |
+| `P1833` | P1833 樱花 | [源码](gesp/6/practice/P1833.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p1833/) · [博客](https://www.coderli.com/gesp-6-luogu-p1833/) |
