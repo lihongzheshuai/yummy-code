@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-B2109 统计数字字符个数
+ * 题目: B2109 统计数字字符个数
  * 题号: B2109
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-b2109/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-b2109/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-b2109/
+ * 标准: C++11
  */
 
 #include <iostream>

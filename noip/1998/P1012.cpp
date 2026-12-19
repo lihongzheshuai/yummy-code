@@ -1,4 +1,13 @@
 /**
+ * 题目: P1012 拼数
+ * 题号: P1012
+ * 归属: NOIP 1998 真题
+ * Wiki题解: https://wiki.coderli.com/noirelated/noip/1998/noip-1998-luogu-p1012/
+ * 博客题解: https://www.coderli.com/noip-1998-luogu-p1012/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1012 [NOIP 1998 提高组] 拼数
  * Algorithm: 邻项交换贪心与自定义字符串拼接排序 (Adjacent-Swap Greedy & Custom String Sorting)
  * Standard: C++11 (CCF GESP 四级 / CSP-J 官方规范)

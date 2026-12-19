@@ -1,3 +1,12 @@
+/**
+ * 题目: P1104 生日
+ * 题号: P1104
+ * 归属: GESP 4级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p1104/
+ * 博客题解: https://www.coderli.com/gesp-4-luogu-p1104/
+ * 标准: C++11
+ */
+
 #include <iostream>
 #include <string>
 #include <vector>

@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP七级 / CSP-S 题解：luogu-P3371 【模板】单源最短路径（弱化版）
+ * 题目: P3371 单源最短路径（弱化版）
  * 题号: P3371
- * 归属: GESP七级 / CSP-S / 洛谷经典图论模板
- * 博客: https://www.coderli.com/gesp-7-luogu-p3371/
- * 标准: C++11 (严格遵循 CCF GESP 官方规范)
+ * 归属: GESP 7级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/7/practice/gesp-7-luogu-p3371/
+ * 博客题解: https://www.coderli.com/gesp-7-luogu-p3371/
+ * 标准: C++11
  */
 
 #include <iostream>

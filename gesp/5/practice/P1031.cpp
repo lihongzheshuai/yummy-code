@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++五级练习题 luogu-P1031 [NOIP 2002 提高组] 均分纸牌
+ * 题目: P1031 均分纸牌
  * 题号: P1031
- * 归属: GESP5级
- * 博客: https://www.coderli.com/gesp-5-luogu-p1031/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1031/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1031/
+ * 标准: C++11
  */
 
 #include <iostream>

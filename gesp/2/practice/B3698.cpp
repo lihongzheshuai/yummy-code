@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-B3698 [语言月赛202301] 一次函数
+ * 题目: B3698 一次函数
  * 题号: B3698
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-b3698/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-b3698/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-b3698/
+ * 标准: C++11
  */
 
 #include <iostream>

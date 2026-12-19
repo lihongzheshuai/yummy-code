@@ -1,9 +1,17 @@
 /**
- * 题目: 【GESP/CSP练习】GESP五级 / CSP-J 题解：luogu-P2440 木材加工
+ * 题目: P2440 木材加工
  * 题号: P2440
- * 归属: GESP5级 / CSP-J
- * 博客: https://www.coderli.com/gesp-5-luogu-p2440-wood-cut/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p2440-wood-cut/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p2440-wood-cut/
+ * 标准: C++11
+ */
+
+/**
+ * Problem: luogu-P2440 木材加工
+ * Algorithm: 二分答案 (Binary Search on Answer) / 单调性判定
+ * Standard: C++11 (CCF GESP 官方大纲规范)
+ * Author: OneCoder
  */
 
 #include <iostream>

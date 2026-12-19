@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级模拟题 luogu-B3849 [GESP样题 三级] 进制转换
+ * 题目: B3849 进制转换
  * 题号: B3849
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-b3849/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-b3849/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-b3849/
+ * 标准: C++11
  */
 
 #include <iostream>

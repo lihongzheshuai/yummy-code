@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-p1567, 统计天数
+ * 题目: P1567 统计天数
  * 题号: P1567
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-p1567/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-p1567/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-p1567/
+ * 标准: C++11
  */
 
 #include <cmath>

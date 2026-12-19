@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP五级 / CSP-J 题解：luogu-P1223 排队接水
+ * 题目: P1223 排队接水
  * 题号: P1223
- * 归属: GESP5级 / CSP-J
- * 博客: https://www.coderli.com/gesp-5-luogu-p1223-queue-water/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1223-queue-water/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1223-queue-water/
+ * 标准: C++11
  */
 
 #include <iostream>

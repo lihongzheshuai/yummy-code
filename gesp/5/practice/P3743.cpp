@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++五级练习 luogu-P3743 小鸟的设备
+ * 题目: P3743 小鸟的设备
  * 题号: P3743
- * 归属: GESP5级
- * 博客: https://www.coderli.com/gesp-5-luogu-p3743/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p3743/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p3743/
+ * 标准: C++11
  */
 
 #include <iomanip>
@@ -38,8 +39,6 @@ bool check(double T) {
 
 int main() {
     // 优化标准 I/O 效率
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
 
     if (!(cin >> n >> p)) return 0;
 

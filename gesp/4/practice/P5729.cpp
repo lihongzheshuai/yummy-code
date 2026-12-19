@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++四级练习 luogu-P5729 【深基5.例7】工艺品制作
+ * 题目: P5729 工艺品制作
  * 题号: P5729
- * 归属: GESP4级
- * 博客: https://www.coderli.com/gesp-4-luogu-p5729/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 4级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p5729/
+ * 博客题解: https://www.coderli.com/gesp-4-luogu-p5729/
+ * 标准: C++11
  */
 
 #include <cmath>

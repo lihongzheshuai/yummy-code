@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP八级 / CSP-S 题解：luogu-P3388 【模板】割点（顶）
+ * 题目: luogu-P3388 【模板】割点（顶）
  * 题号: P3388
- * 归属: GESP八级 / CSP-S / 高级图论·Tarjan算法求无向图割点
- * 博客: https://www.coderli.com/gesp-8-luogu-p3388/
- * 标准: C++11 (严格遵循 CCF GESP 官方规范)
+ * 归属: GESP 8级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p3388/
+ * 博客题解: https://www.coderli.com/gesp-8-luogu-p3388/
+ * 标准: C++11
  */
 
 #include <iostream>
@@ -32,7 +33,7 @@ bool is_cut[MAXN];
 
 /**
  * Tarjan 深度优先遍历算法求无向图割点
- * 
+ *
  * @param u 当前正在访问的图节点编号
  * @param fa 当前节点在 DFS 搜索树中的父节点编号（根节点的父节点传入 0）
  */

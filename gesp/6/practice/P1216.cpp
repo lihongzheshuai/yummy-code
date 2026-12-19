@@ -1,9 +1,17 @@
 /**
- * 题目: 【GESP/CSP练习】GESP六级 / CSP-J 题解：luogu-P1216 [USACO1.5] 数字三角形
+ * 题目: P1216 数字三角形
  * 题号: P1216
- * 归属: GESP六级 / CSP-J
- * 博客: https://www.coderli.com/gesp-6-luogu-p1216-triangle-dp/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 6级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p1216-triangle-dp/
+ * 博客题解: https://www.coderli.com/gesp-6-luogu-p1216-triangle-dp/
+ * 标准: C++11
+ */
+
+/**
+ * Problem: luogu-P1216 [USACO1.5] 数字三角形
+ * Algorithm: 基础动态规划 (坐标型逆推 / 自底向上 DP)
+ * Standard: C++11 (CCF GESP 官方大纲规范)
+ * Author: OneCoder
  */
 
 #include <iostream>

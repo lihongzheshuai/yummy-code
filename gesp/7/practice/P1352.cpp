@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP七级 / CSP-S 题解：luogu-P1352 [NOIP2008 提高组] 没有上司的舞会
+ * 题目: P1352 没有上司的舞会
  * 题号: P1352
- * 归属: GESP七级 / CSP-S / 树形动态规划经典题
- * 博客: https://www.coderli.com/gesp-7-luogu-p1352/
- * 标准: C++11 (严格遵循 CCF GESP 官方规范)
+ * 归属: GESP 7级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/7/practice/gesp-7-luogu-p1352/
+ * 博客题解: https://www.coderli.com/gesp-7-luogu-p1352/
+ * 标准: C++11
  */
 
 #include <iostream>

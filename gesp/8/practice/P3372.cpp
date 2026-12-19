@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP八级 / CSP-S 题解：luogu-P3372 【模板】线段树 1
+ * 题目: P3372 线段树 1
  * 题号: P3372
- * 归属: GESP八级 / CSP-S / 高级数据结构·线段树区间加与Lazy标记维护
- * 博客: https://www.coderli.com/gesp-8-luogu-p3372/
- * 标准: C++11 (严格遵循 CCF GESP 官方规范)
+ * 归属: GESP 8级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p3372/
+ * 博客题解: https://www.coderli.com/gesp-8-luogu-p3372/
+ * 标准: C++11
  */
 
 #include <iostream>

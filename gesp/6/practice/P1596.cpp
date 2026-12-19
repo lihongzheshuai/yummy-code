@@ -1,4 +1,13 @@
 /**
+ * 题目: P1596 Lake Counting S
+ * 题号: P1596
+ * 归属: GESP 6级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p1596/
+ * 博客题解: https://www.coderli.com/gesp-6-luogu-p1596/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1596 [USACO10OCT] Lake Counting S
  * Algorithm: 八方向广度优先搜索与连通块计数 (8-Directional BFS & Connected Components Flood Fill)
  * Standard: C++11 (CCF GESP 六级 / CSP-J 官方规范)

@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP六级 / CSP-J 题解：luogu-P1002 [NOIP2002 普及组] 过河卒
+ * 题目: P1002 过河卒
  * 题号: P1002
- * 归属: GESP6级
- * 博客: https://www.coderli.com/gesp-5-luogu-p1002-soldier/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 6级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/6/practice/gesp-5-luogu-p1002-soldier/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1002-soldier/
+ * 标准: C++11
  */
 
 /**
@@ -27,8 +28,6 @@ long long dp[25][25]; // 核心：必须使用 long long 防止整数溢出
 
 int main() {
     // 基础流加速
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
 
     int bx, by, hx, hy;
     if (!(cin >> bx >> by >> hx >> hy)) {

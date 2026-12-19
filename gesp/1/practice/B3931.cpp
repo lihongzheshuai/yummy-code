@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++一级练习 luogu-B3931, [语言月赛 202402] 射箭
+ * 题目: B3931 射箭
  * 题号: B3931
- * 归属: GESP1级
- * 博客: https://www.coderli.com/gesp-1-luogu-b3931/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 1级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/1/practice/gesp-1-luogu-b3931/
+ * 博客题解: https://www.coderli.com/gesp-1-luogu-b3931/
+ * 标准: C++11
  */
 
 #include <iostream>

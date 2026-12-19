@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++五级练习（贪心思想考点） luogu-P9532 [YsOI2023] 前缀和
+ * 题目: P9532 前缀和
  * 题号: P9532
- * 归属: GESP5级
- * 博客: https://www.coderli.com/gesp-5-luogu-p9532/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p9532/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p9532/
+ * 标准: C++11
  */
 
 #include <cmath>

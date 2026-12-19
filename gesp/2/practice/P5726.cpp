@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-P5726 【深基4.习9】打分
+ * 题目: P5726 打分
  * 题号: P5726
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-p5726/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-p5726/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-p5726/
+ * 标准: C++11
  */
 
 #include <cmath>

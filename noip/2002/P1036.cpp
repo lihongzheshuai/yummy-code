@@ -1,4 +1,13 @@
 /**
+ * 题目: P1036 选数
+ * 题号: P1036
+ * 归属: NOIP 2002 真题
+ * Wiki题解: https://wiki.coderli.com/noirelated/noip/2002/noip-2002-luogu-p1036/
+ * 博客题解: https://www.coderli.com/noip-2002-luogu-p1036/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1036 [NOIP2002 普及组] 选数
  * Algorithm: 递归枚举组合与试除法质数判定 (Recursive Combination Enumeration & Primality Test)
  * Standard: C++11 (CCF GESP 四级 / CSP-J 官方规范)

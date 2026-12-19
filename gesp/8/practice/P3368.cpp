@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP八级 / CSP-S 题解：luogu-P3368 【模板】树状数组 2
+ * 题目: P3368 树状数组 2
  * 题号: P3368
- * 归属: GESP八级 / CSP-S / 高级数据结构·差分树状数组模板题
- * 博客: https://www.coderli.com/gesp-8-luogu-p3368/
- * 标准: C++11 (严格遵循 CCF GESP 官方规范)
+ * 归属: GESP 8级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p3368/
+ * 博客题解: https://www.coderli.com/gesp-8-luogu-p3368/
+ * 标准: C++11
  */
 
 #include <iostream>

@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-b3669, [语言月赛202210] 购物节
+ * 题目: B3669 购物节
  * 题号: B3669
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-b3669/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-b3669/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-b3669/
+ * 标准: C++11
  */
 
 #include <cmath>

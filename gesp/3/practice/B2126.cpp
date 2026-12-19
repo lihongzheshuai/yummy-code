@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-B2126 连续出现的字符
+ * 题目: B2126 连续出现的字符
  * 题号: B2126
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-b2126/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-b2126/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-b2126/
+ * 标准: C++11
  */
 
 #include <iostream>

@@ -1,3 +1,12 @@
+/**
+ * 题目: 202512-小杨的爱心快递
+ * 题号: 202512-1
+ * 归属: GESP 1级 真题
+ * Wiki题解: https://wiki.coderli.com/gesp/1/codereal/gesp-1-202512-1/
+ * 博客题解: https://www.coderli.com/gesp-1-202512-1/
+ * 标准: C++11
+ */
+
 #include <cstdio>
 #include <iostream>
 

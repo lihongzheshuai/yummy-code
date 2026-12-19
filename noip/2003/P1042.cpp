@@ -1,4 +1,13 @@
 /**
+ * 题目: P1042 乒乓球
+ * 题号: P1042
+ * 归属: NOIP 2003 真题
+ * Wiki题解: https://wiki.coderli.com/noirelated/noip/2003/noip-2003-luogu-p1042/
+ * 博客题解: https://www.coderli.com/noip-2003-luogu-p1042/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1042 [NOIP 2003 普及组] 乒乓球
  * Algorithm: 字符串存储与多赛制状态机模拟 (String Storage & Multi-Rule Simulation)
  * Standard: C++11 (CCF GESP 五级 / CSP-J 官方规范)

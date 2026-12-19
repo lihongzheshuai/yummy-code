@@ -1,9 +1,18 @@
 /**
- * 题目: 【NOIP真题】2007 纪念品分组 luogu-P1094 | 适用于 GESP五级 / CSP-J 练习
+ * 题目: P1094 纪念品分组
  * 题号: P1094
- * 归属: GESP5级 / NOIP 2007 普及组
- * 博客: https://www.coderli.com/noip-2007-luogu-p1094/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: NOIP 2007 真题
+ * Wiki题解: https://wiki.coderli.com/noirelated/noip/2007/noip-2007-luogu-p1094/
+ * 博客题解: https://www.coderli.com/noip-2007-luogu-p1094/
+ * 标准: C++11
+ */
+
+/**
+ * Problem: luogu-P1094 [NOIP2007 普及组] 纪念品分组
+ * Algorithm: 贪心算法与双指针首尾配对 (Greedy Algorithm & Two-Pointer Pairing)
+ * Standard: C++11 (CCF GESP 五级 / CSP-J 官方规范)
+ * Blog: https://www.coderli.com/noip-2007-luogu-p1094/
+ * Author: OneCoder
  */
 
 #include <iostream>

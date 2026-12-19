@@ -1,9 +1,17 @@
 /**
- * 题目: 【GESP/CSP练习】GESP六级 / CSP-J 题解：luogu-P1443 马的遍历
+ * 题目: P1443 马的遍历
  * 题号: P1443
- * 归属: GESP六级 / CSP-J
- * 博客: https://www.coderli.com/gesp-6-luogu-p1443-knight-traversal/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 6级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p1443-knight-traversal/
+ * 博客题解: https://www.coderli.com/gesp-6-luogu-p1443-knight-traversal/
+ * 标准: C++11
+ */
+
+/**
+ * Problem: luogu-P1443 马的遍历
+ * Algorithm: 广度优先搜索 (Breadth-First Search, BFS) / 网格图无权单源最短路
+ * Standard: C++11 (CCF GESP 官方大纲规范)
+ * Author: OneCoder
  */
 
 #include <iostream>

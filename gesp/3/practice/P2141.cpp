@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-P2141 [NOIP 2014 普及组] 珠心算测验
+ * 题目: P2141 珠心算测验
  * 题号: P2141
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-p2141/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-p2141/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-p2141/
+ * 标准: C++11
  */
 
 #include <iostream>

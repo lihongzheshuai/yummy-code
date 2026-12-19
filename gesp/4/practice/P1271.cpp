@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP四级 / CSP-J 题解：luogu-P1271 【深基9.例1】选举学生会
+ * 题目: P1271 选举学生会
  * 题号: P1271
- * 归属: GESP4级
- * 博客: https://www.coderli.com/gesp-4-luogu-p1271-counting-sort/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 4级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p1271-counting-sort/
+ * 博客题解: https://www.coderli.com/gesp-4-luogu-p1271-counting-sort/
+ * 标准: C++11
  */
 
 /**

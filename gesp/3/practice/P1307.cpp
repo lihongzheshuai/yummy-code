@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-P1307, [NOIP2011 普及组] 数字反转
+ * 题目: P1307 数字反转
  * 题号: P1307
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-p1307/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-p1307/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-p1307/
+ * 标准: C++11
  */
 
 #include <iostream>

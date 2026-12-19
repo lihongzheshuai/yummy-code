@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++四级练习 luogu-P2615 [NOIP 2015 提高组] 神奇的幻方
+ * 题目: P2615 神奇的幻方
  * 题号: P2615
- * 归属: GESP4级
- * 博客: https://www.coderli.com/gesp-4-luogu-p2615/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 4级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p2615/
+ * 博客题解: https://www.coderli.com/gesp-4-luogu-p2615/
+ * 标准: C++11
  */
 
 #include <iostream>

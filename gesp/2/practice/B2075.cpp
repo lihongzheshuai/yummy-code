@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-B2075 幂的末尾
+ * 题目: B2075 幂的末尾
  * 题号: B2075
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-b2075/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-b2075/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-b2075/
+ * 标准: C++11
  */
 
 #include <cstdio>

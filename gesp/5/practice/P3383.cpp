@@ -1,4 +1,13 @@
 /**
+ * 题目: P3383 线性筛素数
+ * 题号: P3383
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p3383/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p3383/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P3383 【模板】线性筛素数
  * Algorithm: 初等数论·欧拉线性筛法 (Euler's Linear Sieve)
  * Standard: C++11 (CCF GESP 五级 / CSP-J 官方规范)

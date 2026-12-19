@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++四、五级练习题 luogu-P1177 【模板】排序
+ * 题目: P1177 排序
  * 题号: P1177
- * 归属: GESP4级
- * 博客: https://www.coderli.com/gesp-5-luogu-p1177/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 4级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/4/practice/gesp-5-luogu-p1177/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1177/
+ * 标准: C++11
  */
 
 #include <iostream>

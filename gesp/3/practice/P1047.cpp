@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-P1047 [NOIP 2005 普及组] 校门外的树
+ * 题目: P1047 校门外的树
  * 题号: P1047
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-p1047/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-p1047/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-p1047/
+ * 标准: C++11
  */
 
 #include <iostream>

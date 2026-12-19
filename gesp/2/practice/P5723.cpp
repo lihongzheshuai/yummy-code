@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-P5723 【深基4.例13】质数口袋
+ * 题目: P5723 质数口袋
  * 题号: P5723
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-p5723/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-p5723/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-p5723/
+ * 标准: C++11
  */
 
 #include <cmath>

@@ -1,3 +1,12 @@
+/**
+ * 题目: 202512-黄金格
+ * 题号: 202512-2
+ * 归属: GESP 2级 真题
+ * Wiki题解: https://wiki.coderli.com/gesp/2/codereal/gesp-2-202512-2/
+ * 博客题解: https://www.coderli.com/gesp-2-202512-2/
+ * 标准: C++11
+ */
+
 #include <iostream>
 
 /**

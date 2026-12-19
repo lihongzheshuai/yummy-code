@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-B3706 [语言月赛202302] 晚秋绝诗
+ * 题目: B3706 晚秋绝诗
  * 题号: B3706
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-b3706/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-b3706/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-b3706/
+ * 标准: C++11
  */
 
 #include <cmath>

@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++一级模拟luogu-B3993，明日复明日
+ * 题目: B3993 明日复明日
  * 题号: B3993
- * 归属: GESP1级
- * 博客: https://www.coderli.com/gesp-1-luogu-b3993/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 1级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/1/practice/gesp-1-luogu-b3993/
+ * 博客题解: https://www.coderli.com/gesp-1-luogu-b3993/
+ * 标准: C++11
  */
 
 #include <iostream>

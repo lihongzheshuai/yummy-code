@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++一级练习 luogu-P1634, 禽兽的传染病
+ * 题目: P1634 禽兽的传染病
  * 题号: P1634
- * 归属: GESP1级
- * 博客: https://www.coderli.com/gesp-1-luogu-p1634/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 1级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/1/practice/gesp-1-luogu-p1634/
+ * 博客题解: https://www.coderli.com/gesp-1-luogu-p1634/
+ * 标准: C++11
  */
 
 #include <iostream>

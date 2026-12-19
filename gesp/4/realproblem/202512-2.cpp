@@ -1,3 +1,12 @@
+/**
+ * 题目: 202512-优先购买
+ * 题号: 202512-2
+ * 归属: GESP 4级 真题
+ * Wiki题解: https://wiki.coderli.com/gesp/4/codereal/gesp-4-202512-2/
+ * 博客题解: https://www.coderli.com/gesp-4-202512-2/
+ * 标准: C++11
+ */
+
 #include <algorithm>
 #include <iostream>
 #include <string>

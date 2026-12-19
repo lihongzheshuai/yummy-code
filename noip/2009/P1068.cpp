@@ -1,4 +1,13 @@
 /**
+ * 题目: P1068 分数线划定
+ * 题号: P1068
+ * 归属: NOIP 2009 真题
+ * Wiki题解: https://wiki.coderli.com/noirelated/noip/2009/noip-2009-luogu-p1068/
+ * 博客题解: https://www.coderli.com/noip-2009-luogu-p1068/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1068 [NOIP2009 普及组] 分数线划定
  * Algorithm: 结构体多关键字排序与比例截断 (Multi-key Struct Sorting)
  * Standard: C++11 (CCF GESP 四级 / CSP-J 官方规范)

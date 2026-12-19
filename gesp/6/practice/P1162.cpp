@@ -1,4 +1,13 @@
 /**
+ * 题目: P1162 填涂颜色
+ * 题号: P1162
+ * 归属: GESP 6级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p1162/
+ * 博客题解: https://www.coderli.com/gesp-6-luogu-p1162/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1162 填涂颜色
  * Algorithm: 广度优先搜索与外围洪水填充 (Breadth-First Search & Outer Boundary Flood Fill)
  * Standard: C++11 (CCF GESP 六级 / CSP-J 官方规范)

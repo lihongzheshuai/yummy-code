@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-B3700 [语言月赛202301] 九九乘方表
+ * 题目: B3700 九九乘方表
  * 题号: B3700
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-b3700/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-b3700/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-b3700/
+ * 标准: C++11
  */
 
 #include <cmath>

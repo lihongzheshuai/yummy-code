@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-B2123 字符串 p 型编码
+ * 题目: B2123 字符串 p 型编码
  * 题号: B2123
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-b2123/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-b2123/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-b2123/
+ * 标准: C++11
  */
 
 #include <iostream>

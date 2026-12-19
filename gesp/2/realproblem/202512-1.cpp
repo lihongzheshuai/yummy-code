@@ -1,3 +1,12 @@
+/**
+ * 题目: 202512-环保能量球
+ * 题号: 202512-1
+ * 归属: GESP 2级 真题
+ * Wiki题解: https://wiki.coderli.com/gesp/2/codereal/gesp-2-202512-1/
+ * 博客题解: https://www.coderli.com/gesp-2-202512-1/
+ * 标准: C++11
+ */
+
 #include <iostream>
 
 /**

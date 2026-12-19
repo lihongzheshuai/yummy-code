@@ -1,4 +1,13 @@
 /**
+ * 题目: P1803 凌乱的yyy / 线段覆盖
+ * 题号: P1803
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1803/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1803/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1803 凌乱的yyy / 线段覆盖
  * Algorithm: 贪心算法·活动安排与右端点排序 (Activity Selection & Right-Endpoint Greedy)
  * Standard: C++11 (CCF GESP 五级 / CSP-J 官方规范)

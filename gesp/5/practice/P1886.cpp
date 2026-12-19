@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++五、六级练习题 luogu-P1886 【模板】单调队列 / 滑动窗口
+ * 题目: P1886 单调队列 / 滑动窗口
  * 题号: P1886
- * 归属: GESP5级
- * 博客: https://www.coderli.com/gesp-6-luogu-p1886/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-6-luogu-p1886/
+ * 博客题解: https://www.coderli.com/gesp-6-luogu-p1886/
+ * 标准: C++11
  */
 
 #include <iostream>
@@ -17,8 +18,6 @@ int q[MAXN];
 
 int main() {
     // 提升 cin cout 的读写速度，防止在读入海量数据时卡常超时
-    std::ios::sync_with_stdio(false);
-    std::cin.tie(nullptr);
 
     int n, k;
     std::cin >> n >> k;

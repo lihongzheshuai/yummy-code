@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++五级练习（初等数论考点） luogu-B3941 [GESP样题 五级] 小杨的锻炼
+ * 题目: B3941 小杨的锻炼
  * 题号: B3941
- * 归属: GESP5级
- * 博客: https://www.coderli.com/gesp-5-luogu-b3941/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-b3941/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-b3941/
+ * 标准: C++11
  */
 
 #include <iostream>

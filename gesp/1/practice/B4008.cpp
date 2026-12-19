@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++一级练习 luogu-B4008, [语言月赛 202407] true
+ * 题目: B4008 true
  * 题号: B4008
- * 归属: GESP1级
- * 博客: https://www.coderli.com/gesp-1-luogu-b4008/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 1级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/1/practice/gesp-1-luogu-b4008/
+ * 博客题解: https://www.coderli.com/gesp-1-luogu-b4008/
+ * 标准: C++11
  */
 
 #include <iostream>

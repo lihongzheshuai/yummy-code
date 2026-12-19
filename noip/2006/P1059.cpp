@@ -1,49 +1,48 @@
 /**
+ * 题目: P1059 明明的随机数
+ * 题号: P1059
+ * 归属: NOIP 2006 真题
+ * Wiki题解: https://wiki.coderli.com/noirelated/noip/2006/noip-2006-luogu-p1059/
+ * 博客题解: https://www.coderli.com/noip-2006-luogu-p1059/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1059 [NOIP2006 普及组] 明明的随机数
- * Algorithm: 桶标记法 (Bucket Flagging · 空间换时间天然有序)
+ * Algorithm: STL 升序排序与双指针去重 (sort + unique)
  * Standard: C++11 (CCF GESP 四级 / CSP-J 官方规范)
  * Author: OneCoder
  */
 
 #include <iostream>
+#include <vector>
+#include <algorithm>
 
 using namespace std;
-
-// bucket[x] 记录数值 x 是否出现过
-// 数值范围 1 ~ 1000，数组大小开 1005 预留安全边界
-int bucket[1005];
 
 int main() {
     int n;
     cin >> n;
 
-    int distinct_cnt = 0; // 记录不重复的随机数个数
-
+    vector<int> a(n);
     for (int i = 0; i < n; ++i) {
-        int x;
-        cin >> x;
-        // 如果该数值之前未出现过，标记为已出现，且计数加 1
-        if (bucket[x] == 0) {
-            bucket[x] = 1;
-            distinct_cnt++;
-        }
+        cin >> a[i];
     }
 
-    // 第一行输出不重复的随机数总个数
-    cout << distinct_cnt << "\n";
+    // 第一步：先对数组进行升序排序，使相同元素紧邻
+    sort(a.begin(), a.end());
 
-    // 第二行按照数值从小到大（下标 1 到 1000）依次扫描输出
-    bool first = true;
-    for (int v = 1; v <= 1000; ++v) {
-        if (bucket[v] == 1) {
-            if (!first) {
-                cout << " ";
-            }
-            cout << v;
-            first = false;
-        }
+    // 第二步：使用 unique 将相邻重复元素剔除至末尾，并获取有效数据的新逻辑边界
+    auto it = unique(a.begin(), a.end());
+
+    // 计算去重后的互不相同的整数个数
+    int m = it - a.begin();
+    cout << m << "\n";
+
+    // 第三步：输出去重并排序后的前 m 个元素
+    for (int i = 0; i < m; ++i) {
+        cout << a[i] << (i + 1 == m ? "\n" : " ");
     }
-    cout << "\n";
 
     return 0;
 }

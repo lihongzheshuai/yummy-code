@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++三级练习 luogu-B2124 判断字符串是否为回文
+ * 题目: B2124 判断字符串是否为回文
  * 题号: B2124
- * 归属: GESP3级
- * 博客: https://www.coderli.com/gesp-3-luogu-b2124/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 3级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-b2124/
+ * 博客题解: https://www.coderli.com/gesp-3-luogu-b2124/
+ * 标准: C++11
  */
 
 #include <iostream>

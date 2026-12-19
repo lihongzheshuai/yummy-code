@@ -1,9 +1,17 @@
 /**
- * 题目: 【GESP/CSP练习】GESP六级 / CSP-J 题解：luogu-P1434 [SHOI2002] 滑雪
+ * 题目: P1434 滑雪
  * 题号: P1434
- * 归属: GESP六级 / CSP-J
- * 博客: https://www.coderli.com/gesp-6-luogu-p1434-skiing-memo/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 6级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p1434-skiing-memo/
+ * 博客题解: https://www.coderli.com/gesp-6-luogu-p1434-skiing-memo/
+ * 标准: C++11
+ */
+
+/**
+ * Problem: luogu-P1434 [SHOI2002] 滑雪
+ * Algorithm: 记忆化搜索 (Memoized Search) / 网格有向无环图 (DAG) 动态规划
+ * Standard: C++11 (CCF GESP 官方大纲规范)
+ * Author: OneCoder
  */
 
 #include <iostream>

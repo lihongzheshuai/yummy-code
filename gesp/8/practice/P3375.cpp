@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP八级 / CSP-S 题解：luogu-P3375 【模板】KMP
+ * 题目: luogu-P3375 【模板】KMP
  * 题号: P3375
- * 归属: GESP八级 / CSP-S / 字符串算法·KMP单模式匹配与next数组
- * 博客: https://www.coderli.com/gesp-8-luogu-p3375/
- * 标准: C++11 (严格遵循 CCF GESP 官方规范)
+ * 归属: GESP 8级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p3375/
+ * 博客题解: https://www.coderli.com/gesp-8-luogu-p3375/
+ * 标准: C++11
  */
 
 #include <iostream>
@@ -21,14 +22,14 @@ int nxt[MAXN];
 /**
  * 预处理模式串 s2 的最长 border 数组（即 KMP 的 next / 前缀函数数组）
  * 利用已匹配的前缀自相似性，递推计算每个前缀子串的最长 border 长度
- * 
+ *
  * @param s 待预处理的模式串 (采用 0-indexed 标准)
  * @param m 模式串长度
  */
 void build_next(const string& s, int m) {
     // 长度为 1 的前缀不存在非自身的真前后缀，border 长度定义为 0
     nxt[0] = 0;
-    
+
     // j 维护当前所能匹配的最长 border 候选长度
     int j = 0;
     for (int i = 1; i < m; ++i) {
@@ -49,14 +50,14 @@ void build_next(const string& s, int m) {
  * KMP 模式匹配主算法
  * 在主串 s1 中高效检索模式串 s2 的所有出现位置
  * 利用 border 性质避免主串指针回溯，使匹配过程保持线性推进
- * 
+ *
  * @param s1 文本主串
  * @param s2 目标模式串
  */
 void kmp_search(const string& s1, const string& s2) {
     int n = s1.size();
     int m = s2.size();
-    
+
     // 模式串当前匹配到的字符数 (对应前缀 s2[0...j-1])
     int j = 0;
     for (int i = 0; i < n; ++i) {

@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++四级练习 luogu-P5730 【深基5.例10】显示屏
+ * 题目: P5730 显示屏
  * 题号: P5730
- * 归属: GESP4级
- * 博客: https://www.coderli.com/gesp-4-luogu-p5730/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 4级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p5730/
+ * 博客题解: https://www.coderli.com/gesp-4-luogu-p5730/
+ * 标准: C++11
  */
 
 #include <iostream>

@@ -1,24 +1,10 @@
 /**
- * 题目: 【GESP】C++五级练习题 luogu-P1182 数列分段 Section II
+ * 题目: P1182 数列分段 Section II
  * 题号: P1182
- * 归属: GESP5级
- * 博客: https://www.coderli.com/gesp-5-luogu-p1182/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
- */
-
-/**
- * P1182 数列分段 Section II
- *
- * 题目要求：
- * 将一个长度为 N 的数列分成 M 段，要求每段连续。
- * 目标是让“每段和的最大值”最小。
- *
- * 思路分析：
- * 这是一个典型的“二分答案”（Binary Search on Answer）问题。
- * 我们二分枚举“每段和的最大值”这一可能得答案（设为 x）。
- * 然后检查：如果每段和最大不超过 x，最少需要分成几段？
- * - 如果最少分成的段数 <= M，说明 x 还可以更小（或者 x 正好），尝试往左搜。
- * - 如果最少分成的段数 > M，说明 x 太小了，塞不下，需要往右搜。
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1182/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1182/
+ * 标准: C++11
  */
 
 #include <climits>

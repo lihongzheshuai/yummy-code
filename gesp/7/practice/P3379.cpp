@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP/CSP练习】GESP七级 / CSP-S 题解：luogu-P3379 【模板】最近公共祖先（LCA）
+ * 题目: P3379 最近公共祖先（LCA）
  * 题号: P3379
- * 归属: GESP七级 / CSP-S / 树论与树上倍增模板题
- * 博客: https://www.coderli.com/gesp-7-luogu-p3379/
- * 标准: C++11 (严格遵循 CCF GESP 官方规范)
+ * 归属: GESP 7级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/7/practice/gesp-7-luogu-p3379/
+ * 博客题解: https://www.coderli.com/gesp-7-luogu-p3379/
+ * 标准: C++11
  */
 
 #include <iostream>

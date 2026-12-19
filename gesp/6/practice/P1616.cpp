@@ -1,9 +1,17 @@
 /**
- * 题目: 【GESP/CSP练习】GESP六级 / CSP-J 题解：luogu-P1616 疯狂的采药
+ * 题目: P1616 疯狂的采药
  * 题号: P1616
- * 归属: GESP六级 / CSP-J
- * 博客: https://www.coderli.com/gesp-6-luogu-p1616-crazy-knapsack/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 6级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/6/practice/gesp-6-luogu-p1616-crazy-knapsack/
+ * 博客题解: https://www.coderli.com/gesp-6-luogu-p1616-crazy-knapsack/
+ * 标准: C++11
+ */
+
+/**
+ * Problem: luogu-P1616 疯狂的采药
+ * Algorithm: 基础动态规划 (完全背包问题 · 一维滚动数组正序优化)
+ * Standard: C++11 (CCF GESP / CSP-J 官方规范)
+ * Author: OneCoder
  */
 
 #include <iostream>

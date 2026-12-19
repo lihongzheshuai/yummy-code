@@ -1,4 +1,13 @@
 /**
+ * 题目: P1308 统计单词数
+ * 题号: P1308
+ * 归属: NOIP 2011 真题
+ * Wiki题解: https://wiki.coderli.com/noirelated/noip/2011/noip-2011-luogu-p1308/
+ * 博客题解: https://www.coderli.com/noip-2011-luogu-p1308/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1308 [NOIP2011 普及组] 统计单词数
  * Algorithm: 字符串检索 · 双端空格哨兵法 (Space Sentinel Padding)
  * Standard: C++11 (CCF GESP / CSP-J 官方规范)

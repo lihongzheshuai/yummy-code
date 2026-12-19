@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】luogu-P1873 [COCI 2011/2012 /#5] EKO / 砍树
+ * 题目: P1873 砍树
  * 题号: P1873
- * 归属: GESP5级
- * 博客: https://www.coderli.com/luogu-p1873-eko/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/luogu-p1873-eko/
+ * 博客题解: https://www.coderli.com/luogu-p1873-eko/
+ * 标准: C++11
  */
 
 /**
@@ -45,8 +46,6 @@ bool check(int mid) {
 
 int main() {
     // 针对百万级输入规模开启 IO 流加速
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
 
     if (!(cin >> n >> m)) {
         return 0;

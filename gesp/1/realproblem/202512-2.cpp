@@ -1,3 +1,12 @@
+/**
+ * 题目: 202512-手机电量显示
+ * 题号: 202512-2
+ * 归属: GESP 1级 真题
+ * Wiki题解: https://wiki.coderli.com/gesp/1/codereal/gesp-1-202512-2/
+ * 博客题解: https://www.coderli.com/gesp-1-202512-2/
+ * 标准: C++11
+ */
+
 #include <iostream>
 
 /**

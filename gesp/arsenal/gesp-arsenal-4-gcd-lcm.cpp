@@ -1,59 +1,43 @@
 /**
- * 题目: 【GESP/CSP】编程武器库-4, 最大公约数和最小公倍数
- * 题号: 
- * 归属: CSP-J
- * 博客: https://www.coderli.com/gesp-arsenal-4-gcd-lcm/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 题目: 武器库-4, 最大公约数和最小公倍数
+ * 题号: gesp-arsenal-4-gcd-lcm
+ * 归属: GESP 编程必备武器库
+ * Wiki题解: https://wiki.coderli.com/gesp/arsenal/gesp-arsenal-4-gcd-lcm/
+ * 博客题解: https://www.coderli.com/gesp-arsenal-4-gcd-lcm/
+ * 标准: C++11
  */
 
 #include <iostream>
-#include <cmath>
+using namespace std;
 
-/**
- * @brief 计算两个整数的最大公约数（GCD）——循环实现
- * @param a 第一个整数
- * @param b 第二个整数
- * @return 返回 a 和 b 的最大公约数
- */
+// 欧几里得算法（辗转相除法）——循环实现，求两个正整数的最大公约数
 int gcd1(int a, int b) {
-    // 欧几里得算法：反复用余数替换除数，直到余数为 0
-    while (s != 0) {
-        int tmp = s;
-        s = l % s;
-        l = tmp;
+    while (b != 0) {
+        int tmp = b;   // 暂存当前除数
+        b = a % b;     // 用余数替换新的除数
+        a = tmp;       // 原除数变为新的被除数
     }
-    return l;
+    return a;          // 余数为 0 时，当前的 a 即为最大公约数
 }
 
-/**
- * @brief 计算两个整数的最大公约数（GCD）——递归实现
- * @param a 第一个整数
- * @param b 第二个整数
- * @return 返回 a 和 b 的最大公约数
- */
-int gdc2(int a, int b) {
-    if (s == 0) {
-        return l;           // 若除数为0，则最大公约数为被除数
+// 欧几里得算法——递归实现
+int gcd2(int a, int b) {
+    if (b == 0) {
+        return a;              // 递归出口：除数为 0 时返回被除数
     }
-    return gdc2(s, l % s);  // 递归：用除数和余数继续计算
+    return gcd2(b, a % b);     // 递归缩小规模：gcd(a, b) = gcd(b, a % b)
 }
 
-/**
- * @brief 计算两个整数的最小公倍数（LCM）
- * @param a 第一个整数
- * @param b 第二个整数
- * @return 返回 a 和 b 的最小公倍数
- */
-int lcm(int a, int b) {
-    // 利用公式：lcm(a,b) = a * b / gcd(a,b)
-    return a * b / gcd1(a, b);
+// 最小公倍数：先除后乘，防止 a * b 中途溢出 int
+long long lcm(long long a, long long b) {
+    return a / gcd1((int)a, (int)b) * b;
 }
 
 int main() {
     int a, b;
-    std::cin >> a >> b;
-    std::cout << gcd1(a, b) << std::endl;
-    std::cout << gdc2(a, b) << std::endl;
-    std::cout << lcm(a, b) << std::endl;
+    cin >> a >> b; // 读入两个正整数
+    cout << gcd1(a, b) << "\n";
+    cout << gcd2(a, b) << "\n";
+    cout << lcm(a, b) << "\n";
     return 0;
 }

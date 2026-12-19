@@ -1,4 +1,13 @@
 /**
+ * 题目: P1605 迷宫
+ * 题号: P1605
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1605/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1605/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1605 迷宫
  * Algorithm: 深度优先搜索与状态回溯 (Depth-First Search & Backtracking on Grid)
  * Standard: C++11 (CCF GESP 五级 / CSP-J 官方规范)

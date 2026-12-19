@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++一级练习 luogu-B2078, 含 k 个 3 的数
+ * 题目: B2078 含 k 个 3 的数
  * 题号: B2078
- * 归属: GESP1级
- * 博客: https://www.coderli.com/gesp-1-luogu-b2078/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 1级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/1/practice/gesp-1-luogu-b2078/
+ * 博客题解: https://www.coderli.com/gesp-1-luogu-b2078/
+ * 标准: C++11
  */
 
 #include <iostream> // 引入输入输出流库

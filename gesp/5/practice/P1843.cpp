@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++五级练习题 luogu-P1843 奶牛晒衣服
+ * 题目: P1843 奶牛晒衣服
  * 题号: P1843
- * 归属: GESP5级
- * 博客: https://www.coderli.com/gesp-5-luogu-p1843/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 5级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1843/
+ * 博客题解: https://www.coderli.com/gesp-5-luogu-p1843/
+ * 标准: C++11
  */
 
 #include <algorithm>

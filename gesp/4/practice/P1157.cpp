@@ -1,4 +1,13 @@
 /**
+ * 题目: P1157 组合的输出
+ * 题号: P1157
+ * 归属: GESP 4级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p1157/
+ * 博客题解: https://www.coderli.com/gesp-4-luogu-p1157/
+ * 标准: C++11
+ */
+
+/**
  * Problem: luogu-P1157 组合的输出
  * Algorithm: 递归枚举与可行性剪枝 (Recursive Combination Enumeration)
  * Standard: C++11 (CCF GESP 四级 / CSP-J 官方规范)

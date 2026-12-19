@@ -1,9 +1,10 @@
 /**
- * 题目: 【GESP】C++二级练习 luogu-B2062, 乘方计算
+ * 题目: B2062 乘方计算
  * 题号: B2062
- * 归属: GESP2级
- * 博客: https://www.coderli.com/gesp-2-luogu-b2062/
- * 标准: C++11 (CCF GESP / CSP 官方规范)
+ * 归属: GESP 2级 练习
+ * Wiki题解: https://wiki.coderli.com/gesp/2/practice/gesp-2-luogu-b2062/
+ * 博客题解: https://www.coderli.com/gesp-2-luogu-b2062/
+ * 标准: C++11
  */
 
 #include <cmath>
