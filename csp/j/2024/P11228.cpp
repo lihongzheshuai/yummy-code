@@ -1,7 +1,7 @@
 /**
  * 题目: 2024真题 | 地图探险 luogu-P11228
  * 题号: P11228
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2024 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2024-p11228/
  * 博客题解: https://www.coderli.com/csp-j-2024-p11228/
  * 标准: C++11

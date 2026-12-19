@@ -1,7 +1,7 @@
 /**
  * 题目: 2021真题 | 插入排序 luogu-P7910
  * 题号: P7910
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2021 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2021-p7910/
  * 博客题解: https://www.coderli.com/csp-j-2021-p7910/
  * 标准: C++11

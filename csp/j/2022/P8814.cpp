@@ -1,7 +1,7 @@
 /**
  * 题目: 2022真题 | 解密 luogu-P8814
  * 题号: P8814
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2022 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2022-p8814-decode/
  * 博客题解: https://www.coderli.com/csp-j-2022-p8814-decode/
  * 标准: C++11

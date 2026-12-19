@@ -1,7 +1,7 @@
 /**
  * 题目: 2025真题 | 异或和 luogu-P14359
  * 题号: P14359
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2025 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2025-p14359/
  * 博客题解: https://www.coderli.com/csp-j-2025-p14359/
  * 标准: C++11

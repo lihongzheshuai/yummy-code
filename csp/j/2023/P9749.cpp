@@ -1,7 +1,7 @@
 /**
  * 题目: 2023真题 | 公路 luogu-P9749
  * 题号: P9749
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2023 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2023-p9749-road/
  * 博客题解: https://www.coderli.com/csp-j-2023-p9749-road/
  * 标准: C++11

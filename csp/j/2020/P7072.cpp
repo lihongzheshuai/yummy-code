@@ -1,7 +1,7 @@
 /**
  * 题目: 2020真题 | 直播获奖 luogu-P7072
  * 题号: P7072
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2020 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2020-p7072/
  * 博客题解: https://www.coderli.com/csp-j-2020-p7072/
  * 标准: C++11

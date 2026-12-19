@@ -1,7 +1,7 @@
 /**
  * 题目: 2019 江西真题 | 面积 luogu-P5681
  * 题号: P5681
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2019 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2019-p5681/
  * 博客题解: https://www.coderli.com/csp-j-2019-p5681/
  * 标准: C++11

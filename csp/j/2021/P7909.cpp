@@ -1,7 +1,7 @@
 /**
  * 题目: 2021真题 | 分糖果 luogu-P7909
  * 题号: P7909
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2021 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2021-p7909/
  * 博客题解: https://www.coderli.com/csp-j-2021-p7909/
  * 标准: C++11

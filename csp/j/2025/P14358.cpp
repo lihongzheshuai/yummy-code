@@ -1,7 +1,7 @@
 /**
  * 题目: 2025真题 | 座位 luogu-P14358
  * 题号: P14358
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2025 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2025-p14358/
  * 博客题解: https://www.coderli.com/csp-j-2025-p14358/
  * 标准: C++11

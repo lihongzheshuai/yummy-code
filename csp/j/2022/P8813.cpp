@@ -1,7 +1,7 @@
 /**
  * 题目: 2022真题 | 乘方 luogu-P8813
  * 题号: P8813
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2022 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2022-p8813-power/
  * 博客题解: https://www.coderli.com/csp-j-2022-p8813-power/
  * 标准: C++11

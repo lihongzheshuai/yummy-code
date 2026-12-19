@@ -1,7 +1,7 @@
 /**
  * 题目: 2019真题 | 纪念品 luogu-P5662
  * 题号: P5662
- * 归属: CSP-J 2026 真题
+ * 归属: CSP-J 2019 真题
  * Wiki题解: https://wiki.coderli.com/csp/j/realexam/second-round/csp-j-2019-p5662/
  * 博客题解: https://www.coderli.com/csp-j-2019-p5662/
  * 标准: C++11
