@@ -164,3 +164,4 @@
 | `bcqm3153` | bcqm-3153 订餐时间 | [源码](gesp/1/practice/bcqm3153.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/1/practice/gesp-1-bcqm-3153/) · [博客](https://www.coderli.com/gesp-1-bcqm-3153/) |
 | `bcqm3154` | bcqm-3154 偶数求和 | [源码](gesp/1/practice/bcqm3154.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/1/practice/gesp-1-bcqm-3154/) · [博客](https://www.coderli.com/gesp-1-bcqm-3154/) |
 | `bcqm3173` | bcqm-3173 上课点名 | [源码](gesp/1/practice/bcqm3173.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/1/practice/gesp-1-bcqm-3173/) · [博客](https://www.coderli.com/gesp-1-bcqm-3173/) |
+| `B2029` | B2029 大象喝水 | [源码](gesp/1/practice/B2029.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/1/practice/gesp-1-luogu-b2029/) · [博客](https://www.coderli.com/gesp-1-luogu-b2029/) |
