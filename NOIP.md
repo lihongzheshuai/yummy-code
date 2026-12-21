@@ -38,3 +38,4 @@
 | 2011 | `P1308` | P1308 统计单词数 | [源码](noip/2011/P1308.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2011/noip-2011-luogu-p1308/) · [博客](https://www.coderli.com/noip-2011-luogu-p1308/) |
 | 2012 | `P1075` | P1075 质因数分解 | [源码](noip/2012/P1075.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2012/2026-09-19-gesp-5-luogu-p1075/) · [博客](https://www.coderli.com/gesp-5-luogu-p1075/) |
 | 2015 | `P2678` | P2678 跳石头 | [源码](noip/2015/P2678.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2015/noip-2015-luogu-p2678/) · [博客](https://www.coderli.com/noip-2015-luogu-p2678/) |
+| 2006 | `P1063` | P1063 能量项链 | [源码](noip/2006/P1063.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2006/noip-2006-luogu-p1063/) |
