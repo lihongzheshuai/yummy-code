@@ -60,3 +60,4 @@
 | `P5372` | 洛谷 P5372 拓展练习 | [源码](gesp/4/practice/P5372.cpp) |
 | `P5729` | P5729 工艺品制作 | [源码](gesp/4/practice/P5729.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p5729/) · [博客](https://www.coderli.com/gesp-4-luogu-p5729/) |
 | `P5730` | P5730 显示屏 | [源码](gesp/4/practice/P5730.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p5730/) · [博客](https://www.coderli.com/gesp-4-luogu-p5730/) |
+| `P5143` | P5143 攀爬者 | [源码](gesp/4/practice/P5143.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/4/practice/gesp-4-luogu-p5143/) |
