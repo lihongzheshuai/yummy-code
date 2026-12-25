@@ -79,3 +79,4 @@
 | `P3743` | P3743 小鸟的设备 | [源码](gesp/5/practice/P3743.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p3743/) · [博客](https://www.coderli.com/gesp-5-luogu-p3743/) |
 | `P9532` | P9532 前缀和 | [源码](gesp/5/practice/P9532.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p9532/) · [博客](https://www.coderli.com/gesp-5-luogu-p9532/) |
 | `B3612` | B3612 求区间和 | [源码](gesp/5/practice/B3612.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-b3612/) |
+| `P1908` | P1908 逆序对 | [源码](gesp/5/practice/P1908.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1908/) |
