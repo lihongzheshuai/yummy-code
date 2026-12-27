@@ -81,3 +81,4 @@
 | `B3612` | B3612 求区间和 | [源码](gesp/5/practice/B3612.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-b3612/) |
 | `P1908` | P1908 逆序对 | [源码](gesp/5/practice/P1908.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1908/) |
 | `P1255` | P1255 数楼梯 | [源码](gesp/5/practice/P1255.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1255/) |
+| `P1208` | P1208 混合牛奶 | [源码](gesp/5/practice/P1208.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/5/practice/gesp-5-luogu-p1208/) |
