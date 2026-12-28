@@ -21,3 +21,4 @@
 | `P3366` | P3366 最小生成树 | [源码](gesp/7/practice/P3366.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/7/practice/gesp-7-luogu-p3366/) · [博客](https://www.coderli.com/gesp-7-luogu-p3366/) |
 | `P3371` | P3371 单源最短路径（弱化版） | [源码](gesp/7/practice/P3371.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/7/practice/gesp-7-luogu-p3371/) · [博客](https://www.coderli.com/gesp-7-luogu-p3371/) |
 | `P3379` | P3379 最近公共祖先（LCA） | [源码](gesp/7/practice/P3379.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/7/practice/gesp-7-luogu-p3379/) · [博客](https://www.coderli.com/gesp-7-luogu-p3379/) |
+| `P1122` | P1122 最大子树和 | [源码](gesp/7/practice/P1122.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/7/practice/gesp-7-luogu-p1122/) |
