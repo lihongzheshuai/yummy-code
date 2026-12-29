@@ -20,3 +20,4 @@
 | `P3374` | P3374 树状数组 1 | [源码](gesp/8/practice/P3374.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p3374/) · [博客](https://www.coderli.com/gesp-8-luogu-p3374/) |
 | `P3375` | luogu-P3375 【模板】KMP | [源码](gesp/8/practice/P3375.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p3375/) · [博客](https://www.coderli.com/gesp-8-luogu-p3375/) |
 | `P3388` | luogu-P3388 【模板】割点（顶） | [源码](gesp/8/practice/P3388.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p3388/) · [博客](https://www.coderli.com/gesp-8-luogu-p3388/) |
+| `P2014` | P2014 选课 | [源码](gesp/8/practice/P2014.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/8/practice/gesp-8-luogu-p2014/) |
