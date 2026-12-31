@@ -40,3 +40,4 @@
 | 2015 | `P2678` | P2678 跳石头 | [源码](noip/2015/P2678.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2015/noip-2015-luogu-p2678/) · [博客](https://www.coderli.com/noip-2015-luogu-p2678/) |
 | 2006 | `P1063` | P1063 能量项链 | [源码](noip/2006/P1063.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2006/noip-2006-luogu-p1063/) |
 | 2015 | `P2670` | P2670 扫雷游戏 | [源码](noip/2015/P2670.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2015/noip-2015-luogu-p2670/) |
+| 2013 | `P1980` | P1980 计数问题 | [源码](noip/2013/P1980.cpp) · [Wiki 题解](https://wiki.coderli.com/noirelated/noip/2013/noip-2013-luogu-p1980/) |
