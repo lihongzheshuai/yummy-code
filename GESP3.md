@@ -101,3 +101,4 @@
 | `P5733` | 洛谷 P5733 拓展练习 | [源码](gesp/3/practice/P5733.cpp) |
 | `T250431` | luogu-T250431 找元素 | [源码](gesp/3/practice/T250431.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-t250431/) · [博客](https://www.coderli.com/gesp-3-luogu-t250431/) |
 | `bcqm3091` | BCQM3091 选择题判定 | [源码](gesp/3/practice/bcqm3091.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/3/practice/gesp-3-bcqm3091/) · [博客](https://www.coderli.com/gesp-3-bcqm3091/) |
+| `P1598` | P1598 垂直柱状图 | [源码](gesp/3/practice/P1598.cpp) · [Wiki 题解](https://wiki.coderli.com/gesp/3/practice/gesp-3-luogu-p1598/) |
